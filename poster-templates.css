@@ -1,0 +1,87 @@
+/* The Café PWA's page design with the original salon artwork and text restored as editable layers. */
+@font-face{font-family:Fraunces;src:url("./Fraunces-CafeKir.woff2") format("woff2");font-style:normal;font-weight:600 900;font-display:swap}
+@font-face{font-family:DMSans;src:url("./DM-Sans-CafeKir.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}
+@font-face{font-family:Caveat;src:url("./Caveat-CafeKir.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}
+@font-face{font-family:Oswald;src:url("./fonts-Oswald-Latin.woff2") format("woff2");font-style:normal;font-weight:200 700;font-display:swap}
+@font-face{font-family:Instrument;src:url("./fonts-Instrument-Serif.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Instrument;src:url("./fonts-Instrument-Serif-Italic.woff2") format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:BebasNeue;src:url("./fonts-BebasNeue-Latin.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Fraunces;src:url("./Fraunces-CafeKir.woff2") format("woff2");font-weight:600 900;font-display:swap}
+@font-face{font-family:DMSans;src:url("./DM-Sans-CafeKir.woff2") format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Caveat;src:url("./Caveat-CafeKir.woff2") format("woff2");font-weight:600;font-display:swap}
+.poster{position:relative;width:1080px;height:1350px;overflow:hidden;flex-shrink:0;background:#FEFAEB;color:var(--poster-brand-ink,#613321);border:4px solid currentColor;}
+.poster.dark{background:#613321;color:var(--poster-brand-ink,#FEFAEB);}
+.poster .brand{position:absolute;top:47px;left:58px;display:flex;gap:16px;align-items:center;z-index:5;}
+.poster .logo{width:70px;height:70px;border:2px solid currentColor;border-radius:50%;background:transparent;color:inherit;font:700 11px/1.2 DMSans;letter-spacing:1px;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:4px;}
+.poster .logo img{display:none;max-width:100%;max-height:100%;object-fit:contain;}
+.poster .logo.has-image img{display:block;}
+.poster .logo.has-image span{display:none;}
+.poster .shop{font:800 20px DMSans;letter-spacing:3px;}
+.poster .eyebrow{font:700 12px DMSans;letter-spacing:2px;margin-top:7px;}
+.poster .number{position:absolute;right:62px;top:64px;font:700 16px DMSans;letter-spacing:3px;}
+.poster .heading{position:absolute;top:157px;left:64px;margin:0;width:610px;font:900 92px/.99 Fraunces;letter-spacing:-4px;}
+.poster .bodycopy{position:absolute;top:185px;right:64px;width:310px;text-align:right;font:600 23px/1.35 Fraunces;}
+.poster .art{position:absolute;left:76px;top:408px;width:920px;height:650px;display:flex;align-items:center;justify-content:center;}
+.poster .art img{max-width:100%;max-height:100%;object-fit:contain;}
+.poster .bottom{position:absolute;bottom:112px;left:65px;right:65px;display:flex;justify-content:space-between;align-items:center;gap:20px;}
+.poster .chips{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+.poster .pill,.poster .outline{font:700 17px DMSans;letter-spacing:1.6px;padding:16px 22px;border:2px solid currentColor;border-radius:35px;white-space:nowrap;}
+.poster .pill{background:var(--poster-brand-fill,#613321);color:var(--poster-brand-surface,#FEFAEB);border-color:var(--poster-brand-fill,#613321);}
+.poster.dark .pill{background:var(--poster-brand-fill,#FEFAEB);color:var(--poster-brand-surface,#613321);border-color:var(--poster-brand-fill,#FEFAEB);}
+.poster .note{font:700 25px/1.05 Caveat;text-align:right;max-width:260px;}
+.poster .foot{position:absolute;bottom:35px;left:66px;right:66px;border-top:1.6px solid currentColor;padding-top:17px;display:flex;justify-content:space-between;font:700 12px DMSans;letter-spacing:2.2px;}
+.poster .ornament{position:absolute;top:600px;font:36px/2 Fraunces;opacity:.9;}
+.poster .orn-left{left:37px;}
+.poster .orn-right{right:37px;}
+.poster .underline{position:absolute;top:370px;left:66px;width:300px;height:25px;}
+.poster .checker{position:absolute;background:conic-gradient(currentColor 25%,transparent 0 50%,currentColor 0 75%,transparent 0);background-size:28px 28px;}
+.poster .topcheck{top:0;right:0;width:168px;height:28px;}
+.poster .edit{outline:none;}
+.poster .edit:focus{outline:2px dashed #e88155;outline-offset:3px;}
+.poster.layout0 .heading{right:64px;left:auto;text-align:right;}
+.poster.layout0 .bodycopy{left:65px;right:auto;text-align:left;}
+.poster.layout0 .underline{left:auto;right:68px;}
+.poster.layout1 .heading{top:157px;}
+.poster.layout2 .heading{left:0;width:100%;text-align:center;top:155px;}
+.poster.layout2 .bodycopy{top:350px;left:155px;width:762px;text-align:center;}
+.poster.layout2 .art{top:438px;height:610px;}
+.poster.layout2 .underline{top:332px;left:390px;}
+.poster.layout3 .heading{top:160px;left:64px;}
+.poster.layout3 .art{top:410px;}
+.poster.p3 .heading,.poster.p7 .heading,.poster.p10 .heading,.poster.p12 .heading,.poster.p13 .heading,.poster.p15 .heading{font-size:78px;}
+.poster.p2 .heading{font-size:78px;}
+.poster.p5 .heading{font-size:84px;}
+.poster.p9 .heading{font-size:104px;}
+.poster.p9 .bodycopy{width:320px;}
+.poster.p11 .heading{font-size:83px;}
+.poster.p12 .bodycopy{font-size:21px;}
+.poster.p14 .heading{font-size:90px;}
+.poster.p14 .art{height:650px;top:405px;}
+.poster.p14 .bodycopy{top:365px;}
+.poster.p15 .art{top:425px;height:620px;}
+
+/* The Mane Edit: full-bleed salon art plus the same Cafe PWA's editable layer model. */
+.poster.mane-poster{border:0;background:#f7f0dc;color:var(--poster-brand-ink,#07332f);}
+.poster.mane-poster .art.mane-art{position:absolute;inset:0;width:1080px;height:1350px;display:block;z-index:0;overflow:hidden;}
+.poster.mane-poster .art.mane-art img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;}
+.poster.mane-poster .mane-decoration{position:absolute;inset:0;z-index:1;display:block;width:100%;height:100%;max-width:none;max-height:none;pointer-events:none;}
+.poster.mane-poster .poster-qr-slot{position:absolute;left:575.5px;top:503.5px;z-index:3;display:block;width:429.3px;height:460.8px;max-width:none;max-height:none;object-fit:contain;cursor:pointer;}
+.poster.mane-poster .mane-field{position:absolute;z-index:4;display:block;box-sizing:border-box;margin:0;padding:0;min-width:28px;height:auto;overflow:visible;white-space:normal;overflow-wrap:anywhere;word-break:normal;line-height:1.06;outline:none;cursor:text;}
+.poster.mane-poster .mane-field-text{display:block;width:100%;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;}
+.poster.mane-poster .mane-field[data-field="shop"] .mane-field-text::after{content:" —";white-space:pre;}
+.poster.mane-poster .mane-brand-field{z-index:6;}
+.poster.mane-poster .mane-cta-field{z-index:6;}
+.poster.mane-poster .mane-field:focus{outline:2px dashed #e88155;outline-offset:2px;}
+.poster.mane-poster .custom-text-layer{height:auto!important;min-height:32px;overflow:visible;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.15;}
+.poster.mane-poster .logo{display:none;position:absolute;z-index:9;left:1018px;top:72px;width:50px;height:50px;min-width:0;border:1px solid currentColor;border-radius:50%;background:rgba(255,255,255,.7);padding:4px;letter-spacing:0;}
+.poster.mane-poster .logo.has-image{display:flex;}
+.poster.mane-poster .logo img{display:block;max-width:100%;max-height:100%;}
+.poster.mane-poster .logo.has-image span{display:none;}
+.poster.mane-poster .custom-poster-layer{z-index:15;}
+.gallery-art .poster.mane-poster{border:0;}
+
+/* Runtime poster paper is an explicit, independent layer beneath every artwork. */
+.poster.poster-runtime{background:transparent!important;isolation:isolate}
+.poster.poster-runtime>.poster-surface-layer{position:absolute;inset:0;z-index:0;display:block;background:var(--poster-paper,#fefaeb);pointer-events:auto}
+.poster.mane-poster .art.mane-art{z-index:1}
+.poster.mane-poster .mane-decoration{z-index:2}

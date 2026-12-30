@@ -1,0 +1,159 @@
+{
+  "hair-called": {
+    "surfaceColor": "#fce9c0",
+    "artworkSrc": "./artwork-01-hair-called.webp",
+    "thumbnailSrc": "./thumbs-01-hair-called.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  },
+  "price-list": {
+    "surfaceColor": "#fae8bf",
+    "artworkSrc": "./artwork-02-price-list.webp",
+    "thumbnailSrc": "./thumbs-02-price-list.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  },
+  "barber-ritual": {
+    "surfaceColor": "#ffedc9",
+    "artworkSrc": "./artwork-03-barber-ritual.webp",
+    "thumbnailSrc": "./thumbs-03-barber-ritual.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  },
+  "color-menu": {
+    "surfaceColor": "#f8e1b3",
+    "artworkSrc": "./artwork-04-color-menu.webp",
+    "thumbnailSrc": "./thumbs-04-color-menu.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  },
+  "walk-ins": {
+    "surfaceColor": "#f8e9ce",
+    "artworkSrc": "./artwork-05-walk-ins.webp",
+    "thumbnailSrc": "./thumbs-05-walk-ins.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  },
+  "book-your-chair": {
+    "surfaceColor": "#fbe6b6",
+    "artworkSrc": "./artwork-06-book-your-chair.webp",
+    "thumbnailSrc": "./thumbs-06-book-your-chair.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ],
+    "qrSrc": "./art-book-your-chair-qr.png"
+  },
+  "flash-offer": {
+    "surfaceColor": "#f9e8ba",
+    "artworkSrc": "./artwork-07-flash-offer.webp",
+    "thumbnailSrc": "./thumbs-07-flash-offer.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  },
+  "gift-card": {
+    "surfaceColor": "#fff3db",
+    "artworkSrc": "./artwork-08-gift-card.webp",
+    "thumbnailSrc": "./thumbs-08-gift-card.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  },
+  "bring-a-friend": {
+    "surfaceColor": "#fae9bc",
+    "artworkSrc": "./artwork-09-bring-a-friend.webp",
+    "thumbnailSrc": "./thumbs-09-bring-a-friend.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  },
+  "chair-rental": {
+    "surfaceColor": "#f9e9cd",
+    "artworkSrc": "./artwork-10-chair-rental.webp",
+    "thumbnailSrc": "./thumbs-10-chair-rental.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  },
+  "wedding-season": {
+    "surfaceColor": "#f8edd2",
+    "artworkSrc": "./artwork-11-wedding-season.webp",
+    "thumbnailSrc": "./thumbs-11-wedding-season.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  },
+  "openings-today": {
+    "surfaceColor": "#fff4e0",
+    "artworkSrc": "./artwork-12-openings-today.webp",
+    "thumbnailSrc": "./thumbs-12-openings-today.webp",
+    "canvas": [
+      2400,
+      3000
+    ],
+    "alphaThreshold": [
+      12,
+      38
+    ]
+  }
+}
